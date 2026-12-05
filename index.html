@@ -59,7 +59,7 @@
 <meta name="theme-color" content="#EDF1EF">
 <script>try{if(localStorage.getItem("terakoya-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <meta name="format-detection" content="telephone=no">
-<title>薬学てらこやの宿題 v7.53｜微生物免疫学・病態学・衛生・薬理学・解剖学・薬物動態学・生化学</title>
+<title>薬学てらこやの宿題 v7.54｜微生物免疫学・病態学・衛生・薬理学・解剖学・薬物動態学・生化学</title>
 <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   :root{
@@ -4924,7 +4924,9 @@ const EXAMS = {
    ref=0 では何もしない。 */
 const UNO_UNITS = {"KAI01":["解1","細胞から組織へ"],"KAI02":["解2","上皮組織"],"KAI03":["解3","外皮系（皮膚）"],"KAI04":["解4","骨と軟骨"],"KAI05":["解5","筋組織"],"KAI06":["解6","神経系（総論・中枢）"],"KAI07":["解7","脊髄と末梢神経・脳神経"],"KAI08":["解8","自律神経系と伝導路"],"KAI09":["解9","脳血管と脳脊髄液"],"KAI10":["解10","循環器系"],"KAI11":["解11","血液と骨髄・リンパ性器官"],"KAI12":["解12","呼吸器系"],"KAI13":["解13","消化器系"],"KAI14":["解14","泌尿器系"],"KAI15":["解15","生殖器系"],"KAI16":["解16","感覚器系"],"KAI17":["解17","ヒトの先天異常"],"KAI18":["解18","内分泌系"],"BIS01":["微1","微生物学総論"],"BIS02":["微2","細菌① グラム陽性菌と抗酸菌"],"BIS03":["微3","細菌② グラム陰性菌とその他"],"BIS04":["微4","細菌毒素と遺伝子伝達"],"BIS05":["微5","ウイルス"],"BIS06":["微6","真菌・原虫・寄生虫"],"BIS07":["微7","免疫学総論"],"BIS08":["微8","自然免疫"],"BIS09":["微9","T細胞と細胞性免疫"],"BIS10":["微10","B細胞と抗体"],"BIS11":["微11","サイトカインと免疫寛容"],"BIS12":["微12","移植免疫と腫瘍免疫"],"BIS13":["微13","アレルギーと免疫疾患"],"BIS14":["微14","免疫の応用の原理"],"YAK01":["理1","薬理総論・有害事象"],"YAK02":["理2","自律神経系に作用する薬"],"YAK03":["理3","体性神経系に作用する薬"],"YAK04":["理4","精神の薬"],"YAK05":["理5","神経の薬"],"YAK06":["理6","循環器系に作用する薬"],"YAK07":["理7","血液に作用する薬"],"YAK08":["理8","呼吸器系に作用する薬"],"YAK09":["理9","消化器系に作用する薬"],"YAK10":["理10","内分泌・ホルモン療法薬"],"YAK11":["理11","糖尿病の薬"],"YAK12":["理12","脂質異常症・高尿酸血症の薬"],"YAK13":["理13","炎症・抗炎症薬"],"YAK14":["理14","アレルギー・免疫・関節リウマチの薬"],"YAK15":["理15","骨・カルシウム代謝の薬"],"YAK16":["理16","皮膚に作用する薬"],"YAK17":["理17","眼に作用する薬"],"YAK18":["理18","抗菌薬① 細胞壁・細胞膜に働く薬"],"YAK19":["理19","抗菌薬② タンパク質合成に働く薬"],"YAK20":["理20","抗菌薬③ 核酸・葉酸に働く薬・抗結核薬・耐性"],"YAK21":["理21","抗真菌薬"],"YAK22":["理22","抗ウイルス薬"],"YAK23":["理23","抗原虫薬・駆虫薬"],"YAK24":["理24","消毒薬"],"YAK25":["理25","抗悪性腫瘍薬"],"YAK26":["理26","腎・泌尿生殖器系に作用する薬"],"BYO00":["病0","病態の入口：症候と臨床検査値"],"BYO01":["病1","精神神経疾患"],"BYO02":["病2","循環器疾患"],"BYO03":["病3","血液疾患"],"BYO04":["病4","呼吸器疾患"],"BYO05":["病5","消化器疾患"],"BYO06":["病6","腎・泌尿器疾患"],"BYO07":["病7","内分泌・代謝疾患"],"BYO08":["病8","産婦人科・乳腺の疾患"],"BYO09":["病9","アレルギー・免疫疾患"],"BYO10":["病10","皮膚疾患"],"BYO11":["病11","眼と耳鼻の疾患"],"BYO12":["病12","感染症"],"BYO13":["病13","がん薬物療法と緩和ケア"],"BYO14":["病14","高齢者の医療"],"DOT01":["動1","生体膜透過と動態の基礎"],"DOT02":["動2","吸収と生物学的利用能"],"DOT03":["動3","分布とタンパク結合"],"DOT04":["動4","薬物代謝"],"DOT05":["動5","排泄"],"DOT06":["動6","トランスポーター"],"DOT07":["動7","薬物相互作用"],"DOT08":["動8","コンパートメントモデルと速度論"],"DOT09":["動9","動態パラメータの計算"],"DOT10":["動10","TDM"],"DOT11":["動11","特殊集団の薬物動態"],"DOT12":["動12","非線形薬物動態と中毒"],"EIS01":["衛1","化学物質の体内動態と代謝"],"EIS02":["衛2","有害な化学物質"],"EIS03":["衛3","生体防御と毒性・発がん"],"EIS04":["衛4","中毒と死因究明"],"EIS05":["衛5","リスク評価と疫学調査"],"EIS06":["衛6","水環境"],"EIS07":["衛7","大気環境"],"EIS08":["衛8","生態系と化学物質の環境内の動き"],"EIS09":["衛9","地球規模の環境問題"],"EIS10":["衛10","室内環境と廃棄物"],"EIS11":["衛11","環境保全・規制とリスクコミュニケーション"],"EIS12":["衛12","食品の変質"],"EIS13":["衛13","食中毒"],"EIS14":["衛14","食品添加物と食品中の発がん物質"],"EIS15":["衛15","保健機能食品と遺伝子組換え食品"],"EIS16":["衛16","食品安全の法規制とリスクコミュニケーション"],"SEI01":["生1","分子① 細胞の構造と膜輸送"],"SEI02":["生2","分子② 生体分子の構造"],"SEI03":["生3","分子③ DNA の複製・修復と遺伝子工学"],"SEI04":["生4","分子④ 遺伝子の発現"],"SEI05":["生5","生化① タンパク質の機能・成熟・分解"],"SEI06":["生6","生化② 酵素と生体成分の分析"],"SEI07":["生7","生化③ エネルギー代謝と糖質代謝"],"SEI08":["生8","生化④ 脂質代謝と代謝の統合"],"SEI09":["生9","生化⑤ 細胞内情報伝達"],"SEI10":["生10","生化⑥ がんと分子標的"],"SEI11":["生11","栄養① 栄養素と消化・吸収"],"SEI12":["生12","栄養② ビタミンとミネラル"],"SYO01":["薬用1","生薬① 総論・日本薬局方・生合成と品質"],"SYO02":["薬用2","生薬② ポリケタイド・フラボノイド・フェニルプロパノイド・タンニン・精油"],"SYO03":["薬用3","生薬③ テルペノイド・ステロイド・アルカロイドほか"],"SYO04":["薬用4","漢方① 基礎・証・副作用"],"SYO05":["薬用5","漢方② 症状ごとの漢方"],"BUT01":["物1","物質の構造と化学結合"],"BUT02":["物2","電磁波と分子・分子間相互作用"],"BUT03":["物3","熱力学"],"BUT04":["物4","溶液の性質と相平衡"],"BUT05":["物5","化学平衡と電気化学"],"BUT06":["物6","反応速度"],"BUT07":["物7","放射線と放射性医薬品"],"BUN01":["析1","分析の基礎と容量分析"],"BUN02":["析2","定性・純度試験と重量分析"],"BUN03":["析3","分光分析"],"BUN04":["析4","分離分析"],"BUN05":["析5","臨床分析・免疫測定・画像診断"],"BUN06":["析6","構造解析"],"KAG01":["化1","結合・酸と塩基・命名"],"KAG02":["化2","立体化学"],"KAG03":["化3","アルケン・アルキン・共役系"],"KAG04":["化4","芳香族化合物"],"KAG05":["化5","ハロゲン化アルキル（置換と脱離）"],"KAG06":["化6","アルコール・エーテル・アミン"],"KAG07":["化7","カルボニル化合物"],"KAG08":["化8","カルボン酸とその誘導体"],"KAG09":["化9","ヘテロ環と生体分子の化学"],"KAG10":["化10","医薬品の化学"],"KAG11":["化11","無機化合物と錯体"],"ZAI01":["剤1","剤形と製剤総則"],"ZAI02":["剤2","製剤材料と製剤化の操作"],"ZAI03":["剤3","製剤試験と日本薬局方の試験法"],"ZAI04":["剤4","物理薬剤と配合変化"],"ZAI05":["剤5","DDS"],"HOU01":["法1","法令の仕組み・薬剤師法・医療法"],"HOU02":["法2","医薬品医療機器等法① 定義・承認・許可"],"HOU03":["法3","医薬品医療機器等法② 薬局・販売・市販後・救済"],"HOU04":["法4","管理薬"],"HOU05":["法5","社会保障・医療保険・介護保険・地域の薬局"],"HOU06":["法6","医療倫理・患者の権利・情報の扱い"],"HOU07":["法7","医薬品開発とレギュラトリーサイエンス"],"KEN01":["健1","保健統計と疫学"],"KEN02":["健2","感染症の予防と予防接種"],"KEN03":["健3","生活習慣病・母子・学校・職場の保健"],"JOU01":["情1","医薬品情報"],"JOU02":["情2","生物統計"],"JOU03":["情3","臨床研究と EBM"],"JIT01":["実1","処方監査と疑義照会"],"JIT02":["実2","調剤と計算"],"JIT03":["実3","輸液と栄養管理"],"JIT04":["実4","医療安全と医薬品の管理"],"JIT05":["実5","服薬指導と患者対応"],"JIT06":["実6","チーム医療と病棟業務"],"JIT07":["実7","地域医療と在宅"]};
 const UNO_PFX = {"KAI":"kaibou","BIS":"micro","YAK":"yakuri","BYO":"patho","DOT":"doutai","EIS":"kankyo","SEI":"seika","SYO":"shoyaku","KAG":"orgc"};
-const UNO_ORDER = ["kaibou|KAI01","kaibou|KAI02","kaibou|KAI05","seika|SEI01","seika|SEI02","seika|SEI03","seika|SEI04","seika|SEI05","seika|SEI06","seika|SEI07","seika|SEI08","seika|SEI11","seika|SEI12","seika|SEI09","yakuri|YAK01","doutai|DOT01","doutai|DOT02","doutai|DOT03","doutai|DOT04","doutai|DOT05","doutai|DOT06","kaibou|KAI06","kaibou|KAI07","kaibou|KAI08","kaibou|KAI09","yakuri|YAK02","yakuri|YAK03","patho|BYO01","yakuri|YAK04","yakuri|YAK05","kaibou|KAI10","patho|BYO02","yakuri|YAK06","kaibou|KAI11","patho|BYO03","yakuri|YAK07","kaibou|KAI12","patho|BYO04","yakuri|YAK08","kaibou|KAI13","patho|BYO05","yakuri|YAK09","kaibou|KAI14","patho|BYO06","yakuri|YAK26","kaibou|KAI18","patho|BYO07","yakuri|YAK10","yakuri|YAK11","yakuri|YAK12","kaibou|KAI15","patho|BYO08","kaibou|KAI04","yakuri|YAK15","kaibou|KAI03","patho|BYO10","yakuri|YAK16","kaibou|KAI16","patho|BYO11","yakuri|YAK17","micro|BIS07","micro|BIS08","micro|BIS09","micro|BIS10","micro|BIS11","micro|BIS12","micro|BIS13","micro|BIS14","patho|BYO09","yakuri|YAK13","yakuri|YAK14","micro|BIS01","micro|BIS02","micro|BIS03","micro|BIS04","micro|BIS05","micro|BIS06","patho|BYO12","yakuri|YAK18","yakuri|YAK19","yakuri|YAK20","yakuri|YAK21","yakuri|YAK22","yakuri|YAK23","yakuri|YAK24","seika|SEI10","yakuri|YAK25","doutai|DOT07","doutai|DOT08","doutai|DOT09","doutai|DOT10","doutai|DOT11","doutai|DOT12","kaibou|KAI17","shoyaku|SYO01","shoyaku|SYO02","shoyaku|SYO03","shoyaku|SYO04","shoyaku|SYO05","kankyo|EIS01","kankyo|EIS02","kankyo|EIS03","kankyo|EIS05","kankyo|EIS04","kankyo|EIS12","kankyo|EIS14","kankyo|EIS15","kankyo|EIS16","kankyo|EIS13","kankyo|EIS08","kankyo|EIS09","kankyo|EIS11","kankyo|EIS06","kankyo|EIS07","kankyo|EIS10","orgc|KAG10"];
+const UNO_ORDER = ["kaibou|KAI01","kaibou|KAI02","kaibou|KAI05","seika|SEI01","seika|SEI02","seika|SEI03","seika|SEI04","seika|SEI05","seika|SEI06","seika|SEI07","seika|SEI08","seika|SEI11","seika|SEI12","seika|SEI09","yakuri|YAK01","doutai|DOT01","doutai|DOT02","doutai|DOT03","doutai|DOT04","doutai|DOT05","doutai|DOT06","doutai|DOT08","doutai|DOT09","kaibou|KAI06","kaibou|KAI07","kaibou|KAI08","kaibou|KAI09","yakuri|YAK02","yakuri|YAK03","patho|BYO01","yakuri|YAK04","yakuri|YAK05","kaibou|KAI10","kaibou|KAI14","patho|BYO06","yakuri|YAK26","patho|BYO02","yakuri|YAK06","kaibou|KAI11","patho|BYO03","yakuri|YAK07","kaibou|KAI12","patho|BYO04","yakuri|YAK08","kaibou|KAI13","patho|BYO05","yakuri|YAK09","kaibou|KAI18","kaibou|KAI04","kaibou|KAI15","kaibou|KAI17","patho|BYO07","patho|BYO08","yakuri|YAK10","yakuri|YAK11","yakuri|YAK12","yakuri|YAK15","kaibou|KAI03","patho|BYO10","yakuri|YAK16","kaibou|KAI16","patho|BYO11","yakuri|YAK17","micro|BIS07","micro|BIS08","micro|BIS09","micro|BIS10","micro|BIS11","micro|BIS12","micro|BIS13","micro|BIS14","patho|BYO09","yakuri|YAK13","yakuri|YAK14","micro|BIS01","micro|BIS02","micro|BIS03","micro|BIS04","micro|BIS05","micro|BIS06","patho|BYO12","yakuri|YAK18","yakuri|YAK19","yakuri|YAK20","yakuri|YAK21","yakuri|YAK22","yakuri|YAK23","yakuri|YAK24","seika|SEI10","yakuri|YAK25","doutai|DOT07","doutai|DOT10","doutai|DOT11","doutai|DOT12","shoyaku|SYO01","shoyaku|SYO02","shoyaku|SYO03","shoyaku|SYO04","shoyaku|SYO05","orgc|KAG10","kankyo|EIS01","kankyo|EIS02","kankyo|EIS03","kankyo|EIS04","kankyo|EIS05","kankyo|EIS12","kankyo|EIS14","kankyo|EIS15","kankyo|EIS13","kankyo|EIS16","kankyo|EIS08","kankyo|EIS09","kankyo|EIS06","kankyo|EIS07","kankyo|EIS10","kankyo|EIS11"];
+/* 2026-12-05：臓器コースの順（167単元）の位置。科目別の単元一覧もこの順（学習の順）に並べる */
+const UNO_RANK = {"KAI01":0,"KAG01":1,"BUT01":2,"KAG02":3,"BUT04":4,"BUT05":5,"BUT06":6,"KAI02":7,"KAI05":8,"SEI01":9,"SEI02":10,"SEI03":11,"SEI04":12,"SEI05":13,"SEI06":14,"SEI07":15,"SEI08":16,"SEI11":17,"SEI12":18,"SEI09":19,"YAK01":20,"DOT01":21,"DOT02":22,"DOT03":23,"DOT04":24,"DOT05":25,"DOT06":26,"DOT08":27,"DOT09":28,"BYO00":29,"KAI06":30,"KAI07":31,"KAI08":32,"KAI09":33,"YAK02":34,"YAK03":35,"BYO01":36,"YAK04":37,"YAK05":38,"KAI10":39,"KAI14":40,"BYO06":41,"YAK26":42,"BYO02":43,"YAK06":44,"KAI11":45,"BYO03":46,"YAK07":47,"KAI12":48,"BYO04":49,"YAK08":50,"KAI13":51,"BYO05":52,"YAK09":53,"KAI18":54,"KAI04":55,"KAI15":56,"KAI17":57,"BYO07":58,"BYO08":59,"YAK10":60,"YAK11":61,"YAK12":62,"YAK15":63,"KAI03":64,"BYO10":65,"YAK16":66,"KAI16":67,"BYO11":68,"YAK17":69,"BIS07":70,"BIS08":71,"BIS09":72,"BIS10":73,"BIS11":74,"BIS12":75,"BIS13":76,"BIS14":77,"BYO09":78,"YAK13":79,"YAK14":80,"BIS01":81,"BIS02":82,"BIS03":83,"BIS04":84,"BIS05":85,"BIS06":86,"BYO12":87,"YAK18":88,"YAK19":89,"YAK20":90,"YAK21":91,"YAK22":92,"YAK23":93,"YAK24":94,"KEN02":95,"SEI10":96,"YAK25":97,"BYO13":98,"DOT07":99,"DOT10":100,"DOT11":101,"DOT12":102,"BYO14":103,"KAG03":104,"KAG04":105,"KAG05":106,"KAG06":107,"KAG07":108,"KAG08":109,"KAG09":110,"KAG11":111,"BUT02":112,"BUT03":113,"BUT07":114,"BUN01":115,"BUN02":116,"BUN03":117,"BUN04":118,"BUN06":119,"BUN05":120,"SYO01":121,"SYO02":122,"SYO03":123,"SYO04":124,"SYO05":125,"KAG10":126,"ZAI01":127,"ZAI02":128,"ZAI03":129,"ZAI04":130,"ZAI05":131,"EIS01":132,"EIS02":133,"EIS03":134,"EIS04":135,"JOU02":136,"KEN01":137,"EIS05":138,"KEN03":139,"EIS12":140,"EIS14":141,"EIS15":142,"EIS13":143,"EIS16":144,"EIS08":145,"EIS09":146,"EIS06":147,"EIS07":148,"EIS10":149,"EIS11":150,"JOU01":151,"JOU03":152,"HOU01":153,"HOU02":154,"HOU03":155,"HOU04":156,"HOU05":157,"HOU06":158,"HOU07":159,"JIT01":160,"JIT02":161,"JIT03":162,"JIT04":163,"JIT05":164,"JIT06":165,"JIT07":166};
 const UNO_ORGC = { name:"化学", date:"2027-02-20", color:"var(--yuki)", soft:"var(--yuki-soft)" };
 let UNO_ON = false, UNO_M = null, UNO_GD0 = null;
 /* 単元番号 → 名前（番号でなければそのまま返す） */
@@ -4950,8 +4952,9 @@ function unoSet(on){
   UNO_ON = on; UNO_M = null;
   if(on){
     QUESTIONS.forEach((q, i)=>{ if(q._o === undefined) q._o = i; uSwapQ(q); });
-    /* 科目の中の単元を番号の順に（unitsOf は問題の並びの順） */
-    QUESTIONS.sort((a, b)=>{ const x = a.nu || "~", y = b.nu || "~"; return x < y ? -1 : x > y ? 1 : a._o - b._o; });
+    /* 科目の中の単元を臓器コースの順（学習の順）に（unitsOf は問題の並びの順）。2026-12-05 */
+    const rk = q=> (q.nu && UNO_RANK[q.nu] !== undefined) ? UNO_RANK[q.nu] : 9999;
+    QUESTIONS.sort((a, b)=> (rk(a) - rk(b)) || (a._o - b._o));
     EXAMS.orgc = UNO_ORGC;
   }else{
     QUESTIONS.forEach(uUnswapQ); QUESTIONS.sort((a, b)=> a._o - b._o); delete EXAMS.orgc;
@@ -5969,7 +5972,7 @@ function refOf(id){
   return (r === undefined) ? null : r;
 }
 /* ================= v6.3 問題の指摘 ================= */
-const APP_VER = "v7.53";   /* ← ビルド時に実際の版数へ置き換わる */
+const APP_VER = "v7.54";   /* ← ビルド時に実際の版数へ置き換わる */
 const FLAG_REASONS = [
   "答えが違うと思う",
   "内容が古い",
@@ -6450,7 +6453,7 @@ function Records(){
         storeMode==="claude" ? "記録：Claudeアプリに保存（別端末でも引き継がれます）"
         : storeMode==="local" ? "記録：この端末のブラウザに保存"
         : "記録：保存できない環境です。閉じると消えます"}</span>
-      <br><span class="mono">アプリ版数：v7.53（2026-12-05 更新）</span>
+      <br><span class="mono">アプリ版数：v7.54（2026-12-05 更新）</span>
       <br><span class="mono">収録している全7科目の問題はすべて書き下ろしのオリジナルで、過去問・試験問題・市販教材の文章および図版の転載はありません。</span>
       </details><button class="danger" style="margin-top:10px" onclick="resetAll()">記録をすべて消す</button>
     </div>
@@ -10291,6 +10294,9 @@ function dGo(t){
 /* ---------- v6.21 使い方・更新内容 ---------- */
 /* 更新内容（利用者向けのことば）。r:1 は ref=1 の人だけ、r:0 は ref=1 でない人だけに出す */
 const GUIDE_NOTES = [
+  { v:"v7.54", date:"2026-12-05", items:[
+    { r:1, t:"講義を追加・更新", d:"講義（いまは試作版の利用者だけ）：094 腎・泌尿生殖器系に作用する薬" },
+  ]},
   { v:"v7.53", date:"2026-12-05", items:[
     { r:1, t:"講義を追加・更新", d:"講義（いまは試作版の利用者だけ）：094 腎・泌尿生殖器系に作用する薬" },
   ]},
@@ -14888,7 +14894,7 @@ function imEnd(win){
 }
 
 (function(){
-  GAME_IC.immune = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5 19 6v7.53c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6Z"/><path d="M12 8.5v7M8.5 12h7"/></svg>`;
+  GAME_IC.immune = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5 19 6v7.54c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6Z"/><path d="M12 8.5v7M8.5 12h7"/></svg>`;
   /* 2026-11-15：免疫バトルはやめて処方戦記の「感染」の章にまとめる（利用者の決定）。一覧には出さない（画面とコードは残す） */
   NAV_DEEP.immune = "game"; NAV_NOSAVE.push("immune");
   const nt0 = navTab;
